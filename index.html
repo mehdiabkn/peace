@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Peace - Sons apaisants pour le sommeil</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            background: #08090D;
+            color: #F1F0F7;
+            line-height: 1.7;
+        }
+
+        a { color: #7B9CFF; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+
+        .container {
+            max-width: 720px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* Hero */
+        .hero {
+            text-align: center;
+            padding: 80px 0 60px;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            font-weight: 200;
+            letter-spacing: 6px;
+            margin-bottom: 16px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            color: #8B8FA8;
+            margin-bottom: 40px;
+        }
+
+        .orb {
+            width: 160px;
+            height: 160px;
+            margin: 0 auto 40px;
+            border-radius: 50%;
+            background: radial-gradient(circle at 40% 35%,
+                rgba(255,255,255,0.08) 0%,
+                rgba(107,159,232,0.5) 30%,
+                rgba(107,159,232,0.2) 60%,
+                rgba(107,159,232,0.05) 80%,
+                transparent 100%
+            );
+            box-shadow: 0 0 80px rgba(107,159,232,0.2), 0 0 160px rgba(107,159,232,0.08);
+            animation: pulse 4s ease-in-out infinite alternate;
+        }
+
+        @keyframes pulse {
+            from { transform: scale(0.95); opacity: 0.8; }
+            to { transform: scale(1.05); opacity: 1; }
+        }
+
+        .badge {
+            display: inline-block;
+            margin-top: 8px;
+        }
+
+        .badge img {
+            height: 54px;
+        }
+
+        /* Nav */
+        nav {
+            text-align: center;
+            padding: 20px 0;
+            border-bottom: 1px solid #181C28;
+            margin-bottom: 40px;
+        }
+
+        nav a {
+            margin: 0 16px;
+            color: #8B8FA8;
+            font-size: 14px;
+            letter-spacing: 0.5px;
+        }
+
+        nav a:hover { color: #F1F0F7; }
+
+        /* Sections */
+        section {
+            padding: 40px 0;
+        }
+
+        section h2 {
+            font-size: 24px;
+            font-weight: 300;
+            margin-bottom: 24px;
+            color: #F1F0F7;
+        }
+
+        section h3 {
+            font-size: 17px;
+            font-weight: 500;
+            margin: 24px 0 8px;
+            color: #F1F0F7;
+        }
+
+        section p, section li {
+            color: #8B8FA8;
+            font-size: 15px;
+            margin-bottom: 12px;
+        }
+
+        section ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        section ul li::before {
+            content: "- ";
+            color: #4A4D63;
+        }
+
+        .divider {
+            border: none;
+            border-top: 1px solid #181C28;
+            margin: 20px 0;
+        }
+
+        /* Features */
+        .features {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px;
+            margin: 32px 0;
+        }
+
+        .feature {
+            background: #10121A;
+            border: 1px solid #181C28;
+            border-radius: 16px;
+            padding: 24px;
+            text-align: center;
+        }
+
+        .feature .icon {
+            font-size: 28px;
+            margin-bottom: 12px;
+        }
+
+        .feature h3 {
+            font-size: 15px;
+            margin: 0 0 4px;
+        }
+
+        .feature p {
+            font-size: 13px;
+            margin: 0;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 40px 0;
+            border-top: 1px solid #181C28;
+            margin-top: 40px;
+        }
+
+        footer p {
+            color: #4A4D63;
+            font-size: 13px;
+        }
+
+        footer a { color: #7B9CFF; }
+
+        @media (max-width: 600px) {
+            .hero h1 { font-size: 36px; }
+            .features { grid-template-columns: 1fr; }
+            nav a { margin: 0 10px; font-size: 13px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Hero -->
+    <div class="hero">
+        <div class="orb"></div>
+        <h1>Peace</h1>
+        <p>Des ondes pour apaiser votre esprit</p>
+    </div>
+
+    <!-- Nav -->
+    <nav>
+        <a href="#features">Fonctionnalites</a>
+        <a href="#privacy">Confidentialite</a>
+        <a href="#terms">Conditions</a>
+        <a href="#support">Support</a>
+    </nav>
+
+    <div class="container">
+
+        <!-- Features -->
+        <section id="features">
+            <h2>Fonctionnalites</h2>
+            <p>Peace vous aide a trouver le calme et le sommeil grace a des sons immersifs et des mini-jeux apaisants.</p>
+
+            <div class="features">
+                <div class="feature">
+                    <div class="icon">🌊</div>
+                    <h3>Sons immersifs</h3>
+                    <p>Ocean, foret, feu de camp, ondes cerebrales et plus</p>
+                </div>
+                <div class="feature">
+                    <div class="icon">🎮</div>
+                    <h3>Mini-jeux</h3>
+                    <p>Respiration, bulles, etoiles et ondulations</p>
+                </div>
+                <div class="feature">
+                    <div class="icon">🎧</div>
+                    <h3>Audio spatial 3D</h3>
+                    <p>Son binaural et spatial avec AirPods</p>
+                </div>
+                <div class="feature">
+                    <div class="icon">🌙</div>
+                    <h3>Minuterie</h3>
+                    <p>Extinction progressive pour s'endormir</p>
+                </div>
+            </div>
+        </section>
+
+        <hr class="divider">
+
+        <!-- Subscriptions -->
+        <section id="subscriptions">
+            <h2>Abonnements</h2>
+            <p>Peace est gratuit avec des sons inclus. Un abonnement optionnel Peace Premium donne acces a tous les sons et fonctionnalites.</p>
+
+            <h3>Formules disponibles</h3>
+            <ul>
+                <li>Hebdomadaire : 1,99 &euro;/semaine</li>
+                <li>Mensuel : 4,99 &euro;/mois</li>
+                <li>Annuel : 29,99 &euro;/an (soit 2,49 &euro;/mois)</li>
+            </ul>
+
+            <h3>Essai gratuit</h3>
+            <p>Chaque abonnement inclut un essai gratuit de 7 jours. Vous ne serez pas facture pendant la periode d'essai. Si vous n'annulez pas avant la fin de l'essai, l'abonnement demarre automatiquement.</p>
+
+            <h3>Renouvellement et annulation</h3>
+            <p>Les abonnements se renouvellent automatiquement sauf annulation au moins 24 heures avant la fin de la periode en cours. Vous pouvez gerer et annuler vos abonnements dans les Reglages de votre compte Apple (Reglages > [votre nom] > Abonnements).</p>
+
+            <h3>Restauration des achats</h3>
+            <p>Si vous reinstallez l'application ou changez d'appareil, vos achats sont automatiquement restaures via votre compte Apple. Vous pouvez egalement restaurer manuellement depuis l'ecran des parametres de l'application.</p>
+        </section>
+
+        <hr class="divider">
+
+        <!-- Privacy Policy -->
+        <section id="privacy">
+            <h2>Politique de confidentialite</h2>
+            <p><em>Derniere mise a jour : 30 mars 2026</em></p>
+
+            <h3>Aucune collecte de donnees</h3>
+            <p>Peace ne collecte, ne stocke et ne transmet aucune donnee personnelle. Il n'y a pas de compte utilisateur, pas d'inscription, pas d'adresse e-mail, pas de suivi analytique, pas de cookies et pas de trackers.</p>
+
+            <h3>Aucune donnee partagee avec des tiers</h3>
+            <p>Aucune information n'est partagee, vendue ou transmise a des tiers, car aucune donnee n'est collectee.</p>
+
+            <h3>Stockage local uniquement</h3>
+            <p>Vos preferences (volume, dernier son ecoute, progression) sont stockees uniquement sur votre appareil via les mecanismes standards d'iOS (UserDefaults). Ces donnees ne quittent jamais votre telephone et sont supprimees si vous desinstallez l'application.</p>
+
+            <h3>Achats integres</h3>
+            <p>Les abonnements sont geres entierement par Apple via StoreKit. Peace n'a acces a aucune information de paiement, de carte bancaire ou de facturation.</p>
+
+            <h3>Enfants</h3>
+            <p>Peace ne collectant aucune donnee, l'application est conforme aux reglementations relatives a la protection des donnees des enfants (COPPA, RGPD).</p>
+
+            <h3>Contact</h3>
+            <p>Pour toute question relative a la confidentialite : <a href="mailto:mehdi.aberkane.pro@gmail.com">mehdi.aberkane.pro@gmail.com</a></p>
+        </section>
+
+        <hr class="divider">
+
+        <!-- Terms of Use -->
+        <section id="terms">
+            <h2>Conditions d'utilisation</h2>
+            <p><em>Derniere mise a jour : 30 mars 2026</em></p>
+
+            <h3>Acceptation</h3>
+            <p>En telechargeant ou en utilisant Peace, vous acceptez les presentes conditions d'utilisation.</p>
+
+            <h3>Description du service</h3>
+            <p>Peace est une application de relaxation et de sommeil proposant des sons apaisants, des mini-jeux et des outils de bien-etre. L'application ne constitue pas un avis medical et ne remplace pas une consultation professionnelle.</p>
+
+            <h3>Compte utilisateur</h3>
+            <p>Peace ne requiert aucun compte. Aucune inscription n'est necessaire pour utiliser l'application.</p>
+
+            <h3>Abonnements et paiements</h3>
+            <ul>
+                <li>Peace propose des abonnements optionnels geres par Apple via l'App Store.</li>
+                <li>Le paiement est preleve sur votre compte Apple a la confirmation de l'achat.</li>
+                <li>L'abonnement se renouvelle automatiquement sauf annulation au moins 24 heures avant la fin de la periode en cours.</li>
+                <li>La gestion et l'annulation des abonnements se font dans les Reglages de votre compte Apple.</li>
+                <li>Tout essai gratuit non utilise est perdu lors de la souscription a un abonnement.</li>
+            </ul>
+
+            <h3>Propriete intellectuelle</h3>
+            <p>L'ensemble du contenu de Peace (sons, visuels, code, design) est protege par le droit d'auteur. Toute reproduction, redistribution ou utilisation non autorisee est interdite.</p>
+
+            <h3>Limitation de responsabilite</h3>
+            <p>Peace est fourni "en l'etat", sans garantie d'aucune sorte. L'utilisation de l'application se fait a vos propres risques. En aucun cas le developpeur ne pourra etre tenu responsable de dommages directs ou indirects lies a l'utilisation de l'application.</p>
+
+            <h3>Modifications</h3>
+            <p>Ces conditions peuvent etre mises a jour a tout moment. L'utilisation continue de l'application apres modification vaut acceptation des nouvelles conditions.</p>
+
+            <h3>Contact</h3>
+            <p>Pour toute question : <a href="mailto:mehdi.aberkane.pro@gmail.com">mehdi.aberkane.pro@gmail.com</a></p>
+        </section>
+
+        <hr class="divider">
+
+        <!-- Support -->
+        <section id="support">
+            <h2>Support</h2>
+            <p>Pour toute question, probleme technique ou demande concernant Peace, contactez-nous par e-mail :</p>
+            <p><a href="mailto:mehdi.aberkane.pro@gmail.com">mehdi.aberkane.pro@gmail.com</a></p>
+            <p>Nous repondons generalement sous 48 heures.</p>
+        </section>
+
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Peace. Tous droits reserves.</p>
+        <p style="margin-top: 8px;">
+            <a href="#privacy">Confidentialite</a> &middot;
+            <a href="#terms">Conditions</a> &middot;
+            <a href="mailto:mehdi.aberkane.pro@gmail.com">Contact</a>
+        </p>
+    </footer>
+
+</body>
+</html>
