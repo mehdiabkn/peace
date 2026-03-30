@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Peace - Sons apaisants pour le sommeil</title>
+    <title>Peace - Soothing sounds for sleep</title>
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
 
@@ -17,6 +17,61 @@
         a { color: #7B9CFF; text-decoration: none; }
         a:hover { text-decoration: underline; }
 
+        /* Header / Nav */
+        header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 20px 32px;
+            border-bottom: 1px solid #181C28;
+            position: sticky;
+            top: 0;
+            background: rgba(8, 9, 13, 0.92);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            z-index: 10;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .logo-orb {
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            background: radial-gradient(circle at 40% 35%,
+                rgba(255,255,255,0.1) 0%,
+                rgba(107,159,232,0.6) 40%,
+                rgba(107,159,232,0.15) 70%,
+                transparent 100%
+            );
+            box-shadow: 0 0 16px rgba(107,159,232,0.3);
+        }
+
+        .logo span {
+            font-size: 18px;
+            font-weight: 300;
+            letter-spacing: 3px;
+            color: #F1F0F7;
+        }
+
+        nav {
+            display: flex;
+            gap: 28px;
+        }
+
+        nav a {
+            color: #8B8FA8;
+            font-size: 14px;
+            letter-spacing: 0.3px;
+            transition: color 0.2s;
+        }
+
+        nav a:hover { color: #F1F0F7; text-decoration: none; }
+
         .container {
             max-width: 720px;
             margin: 0 auto;
@@ -29,23 +84,10 @@
             padding: 80px 0 60px;
         }
 
-        .hero h1 {
-            font-size: 48px;
-            font-weight: 200;
-            letter-spacing: 6px;
-            margin-bottom: 16px;
-        }
-
-        .hero p {
-            font-size: 18px;
-            color: #8B8FA8;
-            margin-bottom: 40px;
-        }
-
-        .orb {
-            width: 160px;
-            height: 160px;
-            margin: 0 auto 40px;
+        .hero-orb {
+            width: 120px;
+            height: 120px;
+            margin: 0 auto 32px;
             border-radius: 50%;
             background: radial-gradient(circle at 40% 35%,
                 rgba(255,255,255,0.08) 0%,
@@ -63,31 +105,17 @@
             to { transform: scale(1.05); opacity: 1; }
         }
 
-        .badge {
-            display: inline-block;
-            margin-top: 8px;
+        .hero h1 {
+            font-size: 44px;
+            font-weight: 200;
+            letter-spacing: 6px;
+            margin-bottom: 16px;
         }
 
-        .badge img {
-            height: 54px;
-        }
-
-        /* Nav */
-        nav {
-            text-align: center;
-            padding: 20px 0;
-            border-bottom: 1px solid #181C28;
-            margin-bottom: 40px;
-        }
-
-        nav a {
-            margin: 0 16px;
+        .hero p {
+            font-size: 18px;
             color: #8B8FA8;
-            font-size: 14px;
-            letter-spacing: 0.5px;
         }
-
-        nav a:hover { color: #F1F0F7; }
 
         /* Sections */
         section {
@@ -177,56 +205,68 @@
         footer a { color: #7B9CFF; }
 
         @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                gap: 14px;
+                padding: 16px 20px;
+            }
             .hero h1 { font-size: 36px; }
             .features { grid-template-columns: 1fr; }
-            nav a { margin: 0 10px; font-size: 13px; }
+            nav { gap: 16px; }
+            nav a { font-size: 13px; }
         }
     </style>
 </head>
 <body>
 
+    <!-- Header -->
+    <header>
+        <div class="logo">
+            <div class="logo-orb"></div>
+            <span>PEACE</span>
+        </div>
+        <nav>
+            <a href="#features">Features</a>
+            <a href="#privacy">Privacy</a>
+            <a href="#terms">Terms</a>
+            <a href="#support">Support</a>
+        </nav>
+    </header>
+
     <!-- Hero -->
     <div class="hero">
-        <div class="orb"></div>
+        <div class="hero-orb"></div>
         <h1>Peace</h1>
-        <p>Des ondes pour apaiser votre esprit</p>
+        <p>Waves to soothe your mind</p>
     </div>
-
-    <!-- Nav -->
-    <nav>
-        <a href="#features">Fonctionnalites</a>
-        <a href="#privacy">Confidentialite</a>
-        <a href="#terms">Conditions</a>
-        <a href="#support">Support</a>
-    </nav>
 
     <div class="container">
 
         <!-- Features -->
         <section id="features">
-            <h2>Fonctionnalites</h2>
-            <p>Peace vous aide a trouver le calme et le sommeil grace a des sons immersifs et des mini-jeux apaisants.</p>
+            <h2>Features</h2>
+            <p>Peace helps you find calm and fall asleep with immersive sounds and soothing mini-games.</p>
 
             <div class="features">
                 <div class="feature">
                     <div class="icon">🌊</div>
-                    <h3>Sons immersifs</h3>
-                    <p>Ocean, foret, feu de camp, ondes cerebrales et plus</p>
+                    <h3>Immersive Sounds</h3>
+                    <p>Ocean, rainforest, campfire, brainwaves and more</p>
                 </div>
                 <div class="feature">
                     <div class="icon">🎮</div>
-                    <h3>Mini-jeux</h3>
-                    <p>Respiration, bulles, etoiles et ondulations</p>
+                    <h3>Mini-Games</h3>
+                    <p>Breathing, bubbles, stars and ripples</p>
                 </div>
                 <div class="feature">
                     <div class="icon">🎧</div>
-                    <h3>Audio spatial 3D</h3>
-                    <p>Son binaural et spatial avec AirPods</p>
+                    <h3>3D Spatial Audio</h3>
+                    <p>Binaural and spatial sound with AirPods</p>
                 </div>
                 <div class="feature">
                     <div class="icon">🌙</div>
-                    <h3>Minuterie</h3>
-                    <p>Extinction progressive pour s'endormir</p>
+                    <h3>Sleep Timer</h3>
+                    <p>Gradual fade out to fall asleep</p>
                 </div>
             </div>
         </section>
@@ -235,88 +275,88 @@
 
         <!-- Subscriptions -->
         <section id="subscriptions">
-            <h2>Abonnements</h2>
-            <p>Peace est gratuit avec des sons inclus. Un abonnement optionnel Peace Premium donne acces a tous les sons et fonctionnalites.</p>
+            <h2>Subscriptions</h2>
+            <p>Peace is free with included sounds. An optional Peace Premium subscription unlocks all sounds and features.</p>
 
-            <h3>Formules disponibles</h3>
+            <h3>Available Plans</h3>
             <ul>
-                <li>Hebdomadaire : 1,99 &euro;/semaine</li>
-                <li>Mensuel : 4,99 &euro;/mois</li>
-                <li>Annuel : 29,99 &euro;/an (soit 2,49 &euro;/mois)</li>
+                <li>Weekly: $1.99/week</li>
+                <li>Monthly: $4.99/month</li>
+                <li>Yearly: $29.99/year ($2.49/month)</li>
             </ul>
 
-            <h3>Essai gratuit</h3>
-            <p>Chaque abonnement inclut un essai gratuit de 7 jours. Vous ne serez pas facture pendant la periode d'essai. Si vous n'annulez pas avant la fin de l'essai, l'abonnement demarre automatiquement.</p>
+            <h3>Free Trial</h3>
+            <p>Each subscription includes a 7-day free trial. You will not be charged during the trial period. If you don't cancel before the trial ends, the subscription starts automatically.</p>
 
-            <h3>Renouvellement et annulation</h3>
-            <p>Les abonnements se renouvellent automatiquement sauf annulation au moins 24 heures avant la fin de la periode en cours. Vous pouvez gerer et annuler vos abonnements dans les Reglages de votre compte Apple (Reglages > [votre nom] > Abonnements).</p>
+            <h3>Renewal and Cancellation</h3>
+            <p>Subscriptions auto-renew unless canceled at least 24 hours before the end of the current period. You can manage and cancel your subscriptions in your Apple account Settings (Settings > [your name] > Subscriptions).</p>
 
-            <h3>Restauration des achats</h3>
-            <p>Si vous reinstallez l'application ou changez d'appareil, vos achats sont automatiquement restaures via votre compte Apple. Vous pouvez egalement restaurer manuellement depuis l'ecran des parametres de l'application.</p>
+            <h3>Restore Purchases</h3>
+            <p>If you reinstall the app or switch devices, your purchases are automatically restored via your Apple account. You can also restore manually from the app's settings screen.</p>
         </section>
 
         <hr class="divider">
 
         <!-- Privacy Policy -->
         <section id="privacy">
-            <h2>Politique de confidentialite</h2>
-            <p><em>Derniere mise a jour : 30 mars 2026</em></p>
+            <h2>Privacy Policy</h2>
+            <p><em>Last updated: March 30, 2026</em></p>
 
-            <h3>Aucune collecte de donnees</h3>
-            <p>Peace ne collecte, ne stocke et ne transmet aucune donnee personnelle. Il n'y a pas de compte utilisateur, pas d'inscription, pas d'adresse e-mail, pas de suivi analytique, pas de cookies et pas de trackers.</p>
+            <h3>No Data Collection</h3>
+            <p>Peace does not collect, store, or transmit any personal data. There are no user accounts, no registration, no email addresses, no analytics tracking, no cookies, and no trackers.</p>
 
-            <h3>Aucune donnee partagee avec des tiers</h3>
-            <p>Aucune information n'est partagee, vendue ou transmise a des tiers, car aucune donnee n'est collectee.</p>
+            <h3>No Data Shared with Third Parties</h3>
+            <p>No information is shared, sold, or transmitted to third parties, as no data is collected.</p>
 
-            <h3>Stockage local uniquement</h3>
-            <p>Vos preferences (volume, dernier son ecoute, progression) sont stockees uniquement sur votre appareil via les mecanismes standards d'iOS (UserDefaults). Ces donnees ne quittent jamais votre telephone et sont supprimees si vous desinstallez l'application.</p>
+            <h3>Local Storage Only</h3>
+            <p>Your preferences (volume, last played sound, progress) are stored only on your device using standard iOS mechanisms (UserDefaults). This data never leaves your phone and is deleted if you uninstall the app.</p>
 
-            <h3>Achats integres</h3>
-            <p>Les abonnements sont geres entierement par Apple via StoreKit. Peace n'a acces a aucune information de paiement, de carte bancaire ou de facturation.</p>
+            <h3>In-App Purchases</h3>
+            <p>Subscriptions are managed entirely by Apple via StoreKit. Peace has no access to any payment, credit card, or billing information.</p>
 
-            <h3>Enfants</h3>
-            <p>Peace ne collectant aucune donnee, l'application est conforme aux reglementations relatives a la protection des donnees des enfants (COPPA, RGPD).</p>
+            <h3>Children</h3>
+            <p>Since Peace collects no data, the app complies with children's data protection regulations (COPPA, GDPR).</p>
 
             <h3>Contact</h3>
-            <p>Pour toute question relative a la confidentialite : <a href="mailto:mehdi.aberkane.pro@gmail.com">mehdi.aberkane.pro@gmail.com</a></p>
+            <p>For any privacy-related questions: <a href="mailto:mehdi.aberkane.pro@gmail.com">mehdi.aberkane.pro@gmail.com</a></p>
         </section>
 
         <hr class="divider">
 
         <!-- Terms of Use -->
         <section id="terms">
-            <h2>Conditions d'utilisation</h2>
-            <p><em>Derniere mise a jour : 30 mars 2026</em></p>
+            <h2>Terms of Use</h2>
+            <p><em>Last updated: March 30, 2026</em></p>
 
-            <h3>Acceptation</h3>
-            <p>En telechargeant ou en utilisant Peace, vous acceptez les presentes conditions d'utilisation.</p>
+            <h3>Acceptance</h3>
+            <p>By downloading or using Peace, you agree to these terms of use.</p>
 
-            <h3>Description du service</h3>
-            <p>Peace est une application de relaxation et de sommeil proposant des sons apaisants, des mini-jeux et des outils de bien-etre. L'application ne constitue pas un avis medical et ne remplace pas une consultation professionnelle.</p>
+            <h3>Service Description</h3>
+            <p>Peace is a relaxation and sleep app offering soothing sounds, mini-games, and wellness tools. The app does not constitute medical advice and does not replace professional consultation.</p>
 
-            <h3>Compte utilisateur</h3>
-            <p>Peace ne requiert aucun compte. Aucune inscription n'est necessaire pour utiliser l'application.</p>
+            <h3>User Account</h3>
+            <p>Peace does not require an account. No registration is needed to use the app.</p>
 
-            <h3>Abonnements et paiements</h3>
+            <h3>Subscriptions and Payments</h3>
             <ul>
-                <li>Peace propose des abonnements optionnels geres par Apple via l'App Store.</li>
-                <li>Le paiement est preleve sur votre compte Apple a la confirmation de l'achat.</li>
-                <li>L'abonnement se renouvelle automatiquement sauf annulation au moins 24 heures avant la fin de la periode en cours.</li>
-                <li>La gestion et l'annulation des abonnements se font dans les Reglages de votre compte Apple.</li>
-                <li>Tout essai gratuit non utilise est perdu lors de la souscription a un abonnement.</li>
+                <li>Peace offers optional subscriptions managed by Apple via the App Store.</li>
+                <li>Payment is charged to your Apple account upon purchase confirmation.</li>
+                <li>Subscriptions auto-renew unless canceled at least 24 hours before the end of the current period.</li>
+                <li>Subscription management and cancellation are done in your Apple account Settings.</li>
+                <li>Any unused portion of a free trial is forfeited upon subscribing.</li>
             </ul>
 
-            <h3>Propriete intellectuelle</h3>
-            <p>L'ensemble du contenu de Peace (sons, visuels, code, design) est protege par le droit d'auteur. Toute reproduction, redistribution ou utilisation non autorisee est interdite.</p>
+            <h3>Intellectual Property</h3>
+            <p>All Peace content (sounds, visuals, code, design) is protected by copyright. Any unauthorized reproduction, redistribution, or use is prohibited.</p>
 
-            <h3>Limitation de responsabilite</h3>
-            <p>Peace est fourni "en l'etat", sans garantie d'aucune sorte. L'utilisation de l'application se fait a vos propres risques. En aucun cas le developpeur ne pourra etre tenu responsable de dommages directs ou indirects lies a l'utilisation de l'application.</p>
+            <h3>Limitation of Liability</h3>
+            <p>Peace is provided "as is", without warranty of any kind. Use of the app is at your own risk. In no event shall the developer be liable for any direct or indirect damages related to the use of the app.</p>
 
-            <h3>Modifications</h3>
-            <p>Ces conditions peuvent etre mises a jour a tout moment. L'utilisation continue de l'application apres modification vaut acceptation des nouvelles conditions.</p>
+            <h3>Changes</h3>
+            <p>These terms may be updated at any time. Continued use of the app after changes constitutes acceptance of the new terms.</p>
 
             <h3>Contact</h3>
-            <p>Pour toute question : <a href="mailto:mehdi.aberkane.pro@gmail.com">mehdi.aberkane.pro@gmail.com</a></p>
+            <p>For any questions: <a href="mailto:mehdi.aberkane.pro@gmail.com">mehdi.aberkane.pro@gmail.com</a></p>
         </section>
 
         <hr class="divider">
@@ -324,19 +364,19 @@
         <!-- Support -->
         <section id="support">
             <h2>Support</h2>
-            <p>Pour toute question, probleme technique ou demande concernant Peace, contactez-nous par e-mail :</p>
+            <p>For any questions, technical issues, or inquiries about Peace, contact us by email:</p>
             <p><a href="mailto:mehdi.aberkane.pro@gmail.com">mehdi.aberkane.pro@gmail.com</a></p>
-            <p>Nous repondons generalement sous 48 heures.</p>
+            <p>We typically respond within 48 hours.</p>
         </section>
 
     </div>
 
     <!-- Footer -->
     <footer>
-        <p>&copy; 2026 Peace. Tous droits reserves.</p>
+        <p>&copy; 2026 Peace. All rights reserved.</p>
         <p style="margin-top: 8px;">
-            <a href="#privacy">Confidentialite</a> &middot;
-            <a href="#terms">Conditions</a> &middot;
+            <a href="#privacy">Privacy</a> &middot;
+            <a href="#terms">Terms</a> &middot;
             <a href="mailto:mehdi.aberkane.pro@gmail.com">Contact</a>
         </p>
     </footer>
